@@ -1,0 +1,7 @@
+.venv/
+__pycache__/
+.ipynb_checkpoints/
+data/*.csv
+results/holdout_predictions.csv
+results/submission.csv
+~$*

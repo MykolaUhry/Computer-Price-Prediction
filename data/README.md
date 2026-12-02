@@ -1,0 +1,1 @@
+Вихідні файли конкурсу Computer Prices 2025: computer_prices_all.csv, computer_prices_test.csv, sample_submission.csv. Очищені файли train_clean.csv і test_clean.csv створює секція Data Cleaning у `analysis.ipynb`. Для публічного репозиторію перевірте правила поширення даних Kaggle, перш ніж додавати CSV.
